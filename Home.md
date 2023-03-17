@@ -1,4 +1,4 @@
-Welcome to the neuroimaging-tools-resources wiki!*
+Welcome to the neuroimaging-tools-resources wiki!
 
 
 The aim of this project is to gather information about the installation and use of the main neuroimaging software. 
