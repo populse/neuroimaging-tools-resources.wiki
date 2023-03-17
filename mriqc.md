@@ -62,7 +62,7 @@ Launch MIA and configure libraries (AFNI, ANTS, Freesurfer and FSL) in preferenc
 
 Run the `mia_processes.pipelines.preprocess.anat_mriqc_pipeline` or` mia_processes.pipelines.preprocess.bold_mriqc_pipeline` on your file.
 
-# Image Quality Metrics (IQMs)
+# 3. Image Quality Metrics (IQMs)
 
 Some no-reference IQMs are extracted in the final stage of all processing workflows run by MRIQC.
 See here https://mriqc.readthedocs.io/en/latest/measures.html for explanations about each IQMs. 
