@@ -1,5 +1,6 @@
 The Brain Imaging Data Structure ([BIDS](https://bids.neuroimaging.io/)) is a standardized format for organizing and describing neuroimaging data and study outputs.
 Having a standardized format facilitates data reuse/sharing. 
+[BIDS specification](https://bids-specification.readthedocs.io/en/stable/) define how a dataset should be organized. 
 
 Moreover, [several software](https://bids-apps.neuroimaging.io/apps/ ) take a BIDS formatted dataset as input.
 
