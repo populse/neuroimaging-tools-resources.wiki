@@ -1,4 +1,6 @@
-# Python
+# Useful code snippets
+
+## Python
 
 -  I want set xyzt_units field of the NIfTI file to mm/s:
 
@@ -43,6 +45,9 @@ for bold in bold_images:
         img.to_filename(new_path)
 ```
 
-# Matlab
+## Matlab
 
 - etc.
+
+
+# 
